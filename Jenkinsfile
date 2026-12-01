@@ -15,7 +15,7 @@ pipeline {
     }
     stage("Checkout from SCM"){
       steps {
-        git branch: 'main', credentailsId: 'github', url: 'https://github.com/divyashivankar0-source/register-app'
+        git branch: 'main', credentialsId: 'github', url: 'https://github.com/divyashivankar0-source/register-app'
       }
     }
     stage("Build Application"){
